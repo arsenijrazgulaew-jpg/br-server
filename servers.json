@@ -1,12 +1,12 @@
 [
   {
     "id": 1,
-    "name": "НАЗВАНИЕ ТВОЕГО ПРОЕКТА",
+    "name": "Evolution Russia",
     "color": "#FF3B30",
     "online": 1,
     "maxonline": 1000,
-    "ip": "ТВОЙ_IP_С_MAZE_HOST",
-    "port": 7777,
+    "ip": "	185.207.214.14:1977",
+    "port": 1977,
     "password": "",
     "x2": true
   }
