@@ -1,0 +1,13 @@
+[
+  {
+    "id": 1,
+    "name": "НАЗВАНИЕ ТВОЕГО ПРОЕКТА",
+    "color": "#FF3B30",
+    "online": 1,
+    "maxonline": 1000,
+    "ip": "ТВОЙ_IP_С_MAZE_HOST",
+    "port": 7777,
+    "password": "",
+    "x2": true
+  }
+]
