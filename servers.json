@@ -1,13 +1,18 @@
 [
   {
     "id": 1,
-    "name": "Evolution Russia",
-    "color": "#FF3B30",
-    "online": 1,
-    "maxonline": 1000,
     "ip": "185.207.214.14",
     "port": 1977,
-    "password": "",
-    "x2": true
+    "firstName": "EVOLUTION",
+    "secondName": "RUSSIA",
+    "name": "Evolution Russia",
+    "url": "https://githubusercontent.com",
+    "color": "#FF3B30",
+    "online": 1,
+    "maxOnline": 1000,
+    "x2": true,
+    "x2cordx": 0.0,
+    "x2cordy": 0.0,
+    "key": "evolution_1"
   }
 ]
